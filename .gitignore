@@ -1,0 +1,8 @@
+# IDEs
+.idea
+
+# Outputs
+build
+
+# OS
+.DS_Store
